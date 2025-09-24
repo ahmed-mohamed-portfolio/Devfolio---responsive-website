@@ -1,0 +1,401 @@
+:root {
+    --main-color: black;
+    --main-color-rgb: 0, 0, 0;
+    --sec-color: white;
+    --sec-color-rgb: 255, 255, 255;
+    --main-font-size: 1.1rem;
+    --main-font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    --third-color: #0d6efd;
+    --forth-color: #0078ff;
+}
+
+
+* {
+    scroll-padding-top: 100px;
+}
+
+
+body {
+    background-color: rgb(245, 245, 245);
+}
+
+.main-font-family {
+    font-family: var(--main-font-family);
+}
+
+/* ==========start navbar=========== */
+
+.dropdown:hover>.dropdown-menu {
+    display: block;
+}
+
+/* خليت chatgpt يساعد ف النقطه ديه ف افهمها كويس فى شرح الاسايمنت  */
+.dropdown .dropdown>.dropdown-menu {
+    top: 0;
+}
+
+.dropdown-menu {
+    background-color: black;
+}
+
+.dropdown-item {
+    color: white;
+}
+
+/* فى مشكله بسيطه و هى لما اقف و اضغط و امشى بتفضل ظاهره و بتنزل عن مكانه حاجه بسيطه */
+
+.bg-body-tertiary {
+    --bs-tertiary-bg-rgb: var(--main-color-rgb);
+}
+
+.navbar {
+    --bs-navbar-brand-color: var(--sec-color);
+}
+
+.navbar-brand {
+
+    letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+    color: white;
+    /* مش عارف فيه طريقه تانيه اشيل بيها الهوفر و لا لا */
+}
+
+.fontsize-custom {
+    font-size: var(--main-font-size);
+    --bs-navbar-active-color: var(--sec-color);
+}
+
+.navbar-nav {
+    --bs-nav-link-color: var(--sec-color);
+    --bs-nav-link-hover-color: var(--sec-color);
+}
+
+.navbar-toggler-icon {
+
+    background-image: url("../img/toggle.png")
+}
+
+
+
+@media (min-width: 992px) {
+
+    nav .container ul li a::before {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        left: 0;
+        bottom: 0;
+        background-color: white;
+        transition: all 0.3s ease;
+    }
+
+    nav .container ul li:hover a::before {
+        left: 0;
+        width: 65%;
+    }
+
+    .dropdown:hover>.dropdown-menu {
+        display: block;
+    }
+
+    /* خليت chatgpt يساعد ف النقطه ديه ف افهمها كويس فى شرح الاسايمنت  */
+    .dropdown .dropdown>.dropdown-menu {
+        margin-left: 180px;
+        top: 0;
+    }
+
+
+    .dropdown-menu {
+        background-color: white;
+    }
+
+    .dropdown-item {
+        color: black;
+    }
+
+}
+
+
+
+/* ==========end navbar=========== */
+
+/* ==========strat 1st sec=========== */
+
+.f-img {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 1), rgba(0, 0, 0, 0.5)), url(../img/hero-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+h1 {
+    font-size: 3.5rem;
+    color: #fff;
+    font-weight: 600;
+}
+
+.f-img span::after {
+    content: '';
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #fff;
+    animation: type 25s infinite;
+}
+
+/* ==========end 1st sec=========== */
+
+/* =========start 2nd sec===========  */
+#sec-info img {
+    border-radius: 0.5rem;
+}
+
+.progress,
+.progress-stacked {
+    border-radius: 0;
+    --bs-progress-height: 0.75rem;
+}
+
+
+#aboutme::after {
+    content: '';
+    position: absolute;
+    bottom: 10px;
+    left: 0%;
+    width: 120px;
+    border-bottom: 3px solid var(--forth-color);
+}
+
+/* =========end 2nd sec===========  */
+
+/* =========start Services sec=========== */
+.c-f {
+    font-size: 3rem;
+    text-transform: uppercase;
+}
+
+.ico-circle {
+    height: 100px;
+    width: 100px;
+    font-size: 2rem;
+    border-radius: 50%;
+    margin: 30px 0 5px 0;
+    text-align: center;
+    box-shadow: 0 0 0 10px var(--forth-color);
+    transition: all 0.5s ease;
+
+}
+
+
+#cards1 {
+    border-radius: 15px;
+}
+
+
+#cards1:hover .ico-circle {
+    color: white;
+    background-color: var(--forth-color);
+    box-shadow: 0 0 0 10px rgb(205, 225, 248);
+}
+
+.line-mf {
+    width: 40px;
+    height: 5px;
+    background-color: var(--forth-color);
+    margin: 0 auto;
+}
+
+/* =========end Services sec=========== */
+
+/* =========start Services part2 sec=========== */
+.bg-imgg {
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7), rgba(0, 120, 255, 0.7)), url('../img/counters-bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    box-shadow: rgb(0, 120, 255);
+    background-attachment: fixed;
+}
+
+
+
+.ico-circle2 {
+    height: 70px;
+    width: 70px;
+    font-size: 2rem;
+    border-radius: 50%;
+    margin: 5px 0 5px 0;
+    text-align: center;
+    box-shadow: 0 0 0 10px rgb(205, 225, 248);
+
+}
+
+/* =========end Services part2 sec=========== */
+
+
+#por-card {
+    border-radius: 0;
+
+    img {
+        width: 100%;
+        height: 100%;
+        transition: all 0.7s ease;
+    }
+
+    &:hover img {
+        transform: scale(1.2);
+
+    }
+
+}
+
+.small-font {
+    font-size: 0.8rem;
+}
+
+.small-color {
+    color: rgb(65, 154, 255);
+}
+
+
+
+/* =========start Portfolio second sec=========== */
+
+.bg-sec-img {
+    width: 100%;
+    height: auto;
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7), rgba(0, 120, 255, 0.7)), url('../img/overlay-bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+    padding: 8% 0;
+}
+
+/* ابقا راجع على ديه افهمها بنسبه 100% */
+.carousel-indicators [data-bs-target] {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+}
+
+/* =========end Portfolio second sec=========== */
+
+
+/* =========start blog sec=========== */
+
+#carrdd-1 a {
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #1e1e1e;
+    transition: all 0.5s ease-in-out;
+
+    &:hover {
+        color: var(--forth-color);
+    }
+
+}
+
+#carrdd-1 span {
+    top: -10%;
+    left: 50%;
+    background-color: var(--forth-color);
+    padding: 5px 10px;
+    font-size: small;
+}
+
+
+
+.sp-bg-card {
+    background-color: rgb(248, 248, 248);
+
+    img {
+        width: 30px;
+        height: 30px;
+    }
+
+    p {
+        margin: 0;
+    }
+}
+
+
+
+/* =========end blog sec=========== */
+
+
+/* =========start form sec=========== */
+
+
+.small-bg-color {
+    background-color: var(--forth-color);
+}
+
+
+.sp-bordx::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 0%;
+    width: 120px;
+    border-bottom: 3px solid rgb(0, 120, 255);
+}
+
+
+.bg-bg {
+    width: 100%;
+    height: auto;
+    background-image: linear-gradient(rgba(0, 120, 255, 0.7), rgba(0, 120, 255, 0.7)), url('../img/overlay-bg.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    box-shadow: 0 13px 8px -10px rgba(0, 0, 0, 0.1);
+    background-attachment: fixed;
+}
+
+
+.light-black-color {
+    color: #4e4e4e;
+    ;
+}
+
+
+.ico-circle3 {
+    height: 40px;
+    width: 40px;
+    font-size: 1rem;
+    border-radius: 50%;
+    text-align: center;
+    box-shadow: 0 0 0 3px var(--forth-color);
+    transition: all 0.5s ease;
+}
+
+.ico-circle3:hover {
+    color: white;
+    background-color: var(--forth-color);
+    box-shadow: 0 0 0 3px rgb(205, 225, 248);
+}
+
+.btn-last {
+    transition: all 0.5s ease;
+}
+
+.btn-last:hover {
+    color: white;
+    background-color: rgb(51, 147, 255);
+    box-shadow: 0 0 0 4px rgb(205, 225, 248);
+}
+
+
+/* =========end form sec=========== */
+
+.footer-bg-color {
+    background-color: rgb(0, 98, 211);
+}
